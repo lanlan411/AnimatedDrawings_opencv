@@ -3,5 +3,3 @@
 logs/
 torchserve/logs/
 torchserve/model_store/
-output_folder/
-my_character/
